@@ -50,3 +50,21 @@ CLA/DCO 双轨；共建任务与工具包见 https://152.136.39.242/ousif/#adapt
 ## 许可
 
 Apache-2.0，见 [LICENSE](LICENSE)。
+
+<!-- OUSIF-ENGLISH-SECTION -->
+## English
+
+> English companion for international contributors. The Chinese text above is the working source of truth; this section is maintained in sync with it.
+
+**Scope:** OUSIF Python SDK repository: connector client library and Phase 1 reference code.
+
+**Reference implementation:** `ousif-connector-core/phase1/` provides zero-dependency Python examples covering the connector, protocol adapters, common command pool, capability pool, RDP risk reduction, TISA trusted security and scenario interfaces.
+**Quick start:** `cd ousif-connector-core/phase1 && python conformance.py && python cli.py run`.
+**Contract mapping:** unique telemetry `message_id`, `boot_id` + increasing `sequence`, UTC ISO 8601; commands validate lease generation, state version and expiry before `ACCEPTED` then `SUCCEEDED`/`FAILED`; uncertain outcomes are recorded as `UNKNOWN` with resources retained rather than auto-retried.
+**Maturity:** Phase 1 examples are published; a production SDK is still pending. The Python code does not replace the site device-agent scripts.
+
+**Contributing:** Issues and pull requests are welcome. See [CONTRIBUTING.md](https://github.com/OUSIF-ose/.github/blob/main/CONTRIBUTING.md) and [ousif-docs/COMMUNITY.md](https://github.com/OUSIF-ose/ousif-docs/blob/main/COMMUNITY.md). Please label evidence as *implemented*, *simulated*, *pending integration* or *planned*; never present plans or simulations as certified results.
+
+**License:** Apache-2.0.
+
+**Mirrors:** [GitHub OUSIF-ose](https://github.com/OUSIF-ose) (international primary) | [Gitee ousif](https://gitee.com/ousif) (China mirror).
