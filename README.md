@@ -16,11 +16,11 @@
 
 - [ousif-connector-core](https://github.com/OUSIF-ose/ousif-connector-core)：Node.js 连接器中台工程初稿。
 - [ousif-protocol-spec](https://github.com/OUSIF-ose/ousif-protocol-spec)：机器可读契约。
-- `ousif-connector-core/phase1`：早期的 Python 历史模拟器，只作追溯，不是 SDK。
+- ousif-connector-core 中的 Python Phase 1 模拟器：早期历史代码，只作追溯，不是 SDK。
 
 ## 参与共建
 
-欢迎通过 Issue 提出需求或认领开发，流程见[贡献指南](https://github.com/OUSIF-ose/.github/blob/main/CONTRIBUTING.md)。
+本仓库暂不接收 Issue 和 PR。需求、建议或认领开发，请到 [ousif-connector-core 的 Issues](https://github.com/OUSIF-ose/ousif-connector-core/issues) 提出，流程见[贡献指南](https://github.com/OUSIF-ose/.github/blob/main/CONTRIBUTING.md)。
 
 ## 许可
 
@@ -35,9 +35,9 @@ Apache-2.0，见 [LICENSE](LICENSE)。
 
 **Planned scope:** a Python client library for the connector APIs, built on the contracts in [ousif-protocol-spec](https://github.com/OUSIF-ose/ousif-protocol-spec).
 
-**Related implementation today:** [ousif-connector-core](https://github.com/OUSIF-ose/ousif-connector-core) (Node.js connector engineering draft) and [ousif-protocol-spec](https://github.com/OUSIF-ose/ousif-protocol-spec) (machine-readable contracts). `ousif-connector-core/phase1` is an early Python historical simulator kept for reference; it is not an SDK.
+**Related implementation today:** [ousif-connector-core](https://github.com/OUSIF-ose/ousif-connector-core) (Node.js connector engineering draft) and [ousif-protocol-spec](https://github.com/OUSIF-ose/ousif-protocol-spec) (machine-readable contracts). The Python Phase 1 simulator kept in ousif-connector-core is early historical code for reference only; it is not an SDK.
 
-**Contributing:** open an issue to propose or pick up work; see [CONTRIBUTING.md](https://github.com/OUSIF-ose/.github/blob/main/CONTRIBUTING.md).
+**Contributing:** this repository does not take issues or pull requests for now. To propose or pick up work, open an issue in [ousif-connector-core](https://github.com/OUSIF-ose/ousif-connector-core/issues); see [CONTRIBUTING.md](https://github.com/OUSIF-ose/.github/blob/main/CONTRIBUTING.md).
 
 **License:** Apache-2.0.
 
